@@ -1,8 +1,8 @@
 Registro de depuración con IA – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Angélica Tejera Utria
+Fecha: 24/05/26
+Nombre de la rama: angelica_tejera
 
 Importante:
 La IA puede apoyar la depuración, pero toda sugerencia debe revisarse, entenderse y probarse antes de aceptarse.

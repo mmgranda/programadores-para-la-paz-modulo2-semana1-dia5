@@ -1,8 +1,8 @@
 Reflexión de cierre – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Angélica María Tejera Utria
+Fecha: 23/05/26
+Nombre de la rama: angelica_tejera
 
 Escribe una reflexión de 8 a 10 líneas respondiendo:
 
@@ -30,3 +30,13 @@ En tu respuesta menciona al menos cuatro de estas ideas:
 - cultura de paz
 
 Respuesta:
+Esta semana aprendí que la programación y la comunicación digital van de la mano.
+Comprendí que una API permite compartir información entre diferentes sistemas.
+También entendí que JSON organiza los datos de forma clara y ordenada.
+Aprendí a usar fetch para solicitar información desde una página web.
+Las promesas, then y catch ayudan a manejar respuestas y errores correctamente.
+Descubrí que las validaciones son importantes para evitar datos incorrectos.
+La trazabilidad en Git permite controlar los cambios realizados en un proyecto.
+La depuración con IA facilita encontrar errores y mejorar el código rápidamente.
+Además, el lenguaje responsable y el tono adecuado mejoran la comunicación digital.
+Todo esto fortalece la participación ciudadana y promueve una cultura de paz.

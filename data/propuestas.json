@@ -1,16 +1,41 @@
 [
-    {
-      "id": 1,
-      "titulo": "Canal de información verificada",
-      "mensaje": "Crear un canal comunitario para publicar avisos con fuente, fecha y responsable.",
-      "categoria": "prevencion-desinformacion",
-      "audiencia": "comunidad general",
-      "tono": "informativo",
-      "llamadoAccion": "Consultar únicamente los avisos publicados por canales verificados.",
-      "autor": "Equipo comunitario",
-      "estado": "recibida",
-      "revisionEditorial": "pendiente",
-      "fecha": "2026-04-26T00:00:00.000Z"
-    }
-  ]
-  
+  {
+    "id": 1,
+    "titulo": "Canal de información verificada",
+    "mensaje": "Crear un canal comunitario para publicar avisos con fuente, fecha y responsable.",
+    "categoria": "prevencion-desinformacion",
+    "audiencia": "comunidad general",
+    "tono": "informativo",
+    "llamadoAccion": "Consultar únicamente los avisos publicados por canales verificados.",
+    "autor": "Equipo comunitario",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-04-26T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "titulo": "Avisos claros para la comunidad",
+    "mensaje": "Publicar avisos semanales con fuente, fecha y lenguaje claro para prevenir rumores.",
+    "categoria": "prevencion-desinformacion",
+    "audiencia": "comunidad general",
+    "tono": "informativo",
+    "llamadoAccion": "Consulta la información oficial antes de compartir mensajes en grupos comunitarios.",
+    "autor": "Grupo juvenil comunitario",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-05-24T02:16:31.546Z"
+  },
+  {
+    "id": 3,
+    "titulo": "Construyendo una convivencia ciudadana basada en el respeto",
+    "mensaje": "La convivencia ciudadana comienza con pequeñas acciones como respetar las opiniones de los demás, cuidar los espacios públicos y comunicarnos de manera responsable. Una comunidad unida se construye con empatía, tolerancia y diálogo, evitando la violencia y la desinformación.",
+    "categoria": "convivencia-digital",
+    "audiencia": "comunidad general",
+    "tono": "pedagogico",
+    "llamadoAccion": "Participemos activamente en nuestra comunidad, promovamos el respeto y demos ejemplo con nuestras acciones para construir un entorno más pacífico y seguro para todos.",
+    "autor": "Angélica Tejera",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-05-24T02:24:27.256Z"
+  }
+]

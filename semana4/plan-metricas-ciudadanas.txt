@@ -1,51 +1,51 @@
 Plan corto de métricas ciudadanas – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Angélica Tejera Utria
+Fecha: 24/05/26
+Nombre de la rama: angelica_tejera
 
 Una métrica ciudadana es un dato sencillo que ayuda a hacer seguimiento sin invadir la privacidad.
 
 1. ¿Qué se quiere observar?
 
-Respuesta:
+Respuesta: La participación de la comunidad y el funcionamiento de la plataforma de propuestas ciudadanas.
 
 2. Métrica 1:
 Ejemplo: número de propuestas recibidas.
 
-Respuesta:
+Respuesta: Número de propuestas recibidas en la plataforma.
 
 3. ¿Cada cuánto se revisará esta métrica?
 Ejemplo: semanal, quincenal, mensual.
 
-Respuesta:
+Respuesta: Semanalmente.
 
 4. ¿Qué decisión puede tomar la comunidad con esta información?
 
-Respuesta:
+Respuesta: La comunidad puede identificar si la participación ciudadana está aumentando o si se necesitan más espacios de difusión y motivación.
 
 5. Métrica 2:
 Ejemplo: número de propuestas por categoría.
 
-Respuesta:
+Respuesta: Número de propuestas enviadas por categoría.
 
 6. ¿Cómo ayuda esta métrica a organizar mejor la participación?
 
-Respuesta:
+Respuesta: Permite identificar los temas más importantes para la comunidad y organizar mejor las actividades o campañas según las necesidades detectadas.
 
 7. Métrica 3:
 Ejemplo: número de mensajes que requieren revisión editorial.
 
-Respuesta:
+Respuesta: Número de mensajes que requieren revisión editorial antes de publicarse en la web.
 
 8. ¿Qué datos personales NO se deben recolectar para estas métricas?
 
-Respuesta:
+Respuesta: No se deben recolectar contraseñas, números de documento, direcciones exactas, datos bancarios ni información privada innecesaria.
 
 9. ¿Cómo se relacionan las métricas con transparencia y rendición de cuentas?
 
-Respuesta:
+Respuesta: Las métricas permiten mostrar resultados claros sobre la participación y el funcionamiento de la plataforma, ayudando a generar confianza y transparencia en la comunidad.
 
 10. Escribe un compromiso de uso responsable de métricas:
 
-Respuesta:
+Respuesta: Nos comprometemos a utilizar las métricas únicamente para mejorar la participación ciudadana, proteger la privacidad de las personas y promover una comunicación responsable y transparente.

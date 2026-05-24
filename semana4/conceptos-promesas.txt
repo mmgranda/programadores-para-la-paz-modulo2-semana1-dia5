@@ -1,47 +1,47 @@
 Conceptos básicos de promesas – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Angélica Tejera Utria
+Fecha: 23/05/26
+Nombre de la rama: angelica_tejera
 
 Responde con tus propias palabras.
 
 1. ¿Qué es una promesa en JavaScript?
 
-Respuesta:
+Respuesta: Una promesa es una función que representa un resultado que llegará en el futuro, ya sea exitoso o con error.
 
 2. ¿Por qué fetch devuelve una promesa?
 
-Respuesta:
+Respuesta: Porque la solicitud al servidor tarda un tiempo en completarse y JavaScript necesita esperar la respuesta sin detener el programa.
 
 3. ¿Qué significa esperar una respuesta del servidor?
 
-Respuesta:
+Respuesta: Significa que la aplicación envía una petición y debe esperar a que el servidor procese la información y responda.
 
 4. ¿Qué hace .then()?
 
-Respuesta:
+Respuesta: Se ejecuta cuando la promesa fue exitosa y permite trabajar con la respuesta recibida.
 
 5. ¿Qué hace .catch()?
 
-Respuesta:
+Respuesta: Sirve para detectar y manejar errores que ocurren durante la petición o el procesamiento de datos.
 
 6. ¿Qué diferencia hay entre una respuesta exitosa y un error?
 
-Respuesta:
+Respuesta: Una respuesta exitosa entrega la información correctamente, mientras que un error indica que ocurrió un problema en la solicitud o en el servidor.
 
 7. ¿Qué hace respuesta.json() en esta práctica?
 
-Respuesta:
+Respuesta: Convierte la respuesta del servidor en un objeto JSON para poder leer y usar los datos en JavaScript.
 
 8. ¿Qué pasa si el servidor no está funcionando?
 
-Respuesta:
+Respuesta: La petición falla y se genera un error que puede ser capturado con .catch().
 
 9. ¿Por qué una plataforma comunitaria debe mostrar errores comprensibles?
 
-Respuesta:
+Respuesta: Porque ayuda a los usuarios a entender qué ocurrió y cómo pueden solucionar el problema de forma clara y responsable.
 
 10. ¿Cómo se relacionan promesas, fetch y API?
 
-Respuesta:
+Respuesta: fetch se usa para comunicarse con una API y devuelve promesas para manejar las respuestas o errores del servidor de manera organizada.

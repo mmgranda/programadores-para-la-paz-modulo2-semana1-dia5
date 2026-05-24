@@ -1,8 +1,8 @@
 Bitácora de pruebas de API – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Angelica Tejera Utria
+Fecha: 23/05/26
+Nombre de la rama: angelica_tejera
 
 Prueba 1: Consultar propuestas
 
@@ -12,10 +12,10 @@ GET /api/propuestas
 Resultado esperado:
 La API muestra la lista de propuestas.
 
-Resultado observado:
+Resultado observado: La API me muestra las propuestas que he enviado y las que ya estaban guardadas.
 
 ¿Funcionó?
-Respuesta:
+Respuesta: Si
 
 Prueba 2: Enviar propuesta completa
 
@@ -23,13 +23,13 @@ Ruta:
 POST /api/propuestas
 
 Datos enviados:
-Título:
-Mensaje:
-Categoría:
-Audiencia:
-Tono:
-Llamado a la acción:
-Autor:
+Título: Construyendo una convivencia ciudadana basada en el respeto
+Mensaje: La convivencia ciudadana comienza con pequeñas acciones como respetar las opiniones de los demás, cuidar los espacios públicos y comunicarnos de manera responsable. Una comunidad unida se construye con empatía, tolerancia y diálogo, evitando la violencia y la desinformación.
+Categoría: convivencia digital
+Audiencia: comunidad en general
+Tono: pedagogico
+Llamado a la acción: Participemos activamente en nuestra comunidad, promovamos el respeto y demos ejemplo con nuestras acciones para construir un entorno más pacífico y seguro para todos.
+Autor: Angélica Tejera
 
 Resultado esperado:
 La API guarda la propuesta y responde con mensaje de confirmación.
@@ -37,29 +37,31 @@ La API guarda la propuesta y responde con mensaje de confirmación.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta: Si. La API respondió correctamente y confirmó que la propuesta fue guardada.
 
 Prueba 3: Enviar sin título
 
 Resultado esperado:
 La API responde que falta el título.
 
-Resultado observado:
+Resultado observado:La API mostró un mensaje indicando que "Falta el título. Toda propuesta debe tener un título claro."
 
 ¿Funcionó?
-Respuesta:
+Respuesta: Si
 
 Prueba 4: Enviar sin mensaje
 
 Resultado esperado:
 La API responde que falta el mensaje.
 
-Resultado observado:
+Resultado observado: La Api mostrón un mensaje "Falta el mensaje. Toda propuesta debe explicar su propósito comunitario."
 
 ¿Funcionó?
-Respuesta:
+Respuesta: SI
 
 Conclusión:
 ¿Qué prueba te ayudó más a entender el funcionamiento de la API?
 
 Respuesta:
+La prueba que más me ayudó a entender el funcionamiento de la API fue la de enviar datos incompletos
+porque permitió observar cómo funcionan las validaciones y cómo la API responde cuando existe un error en la información enviada.

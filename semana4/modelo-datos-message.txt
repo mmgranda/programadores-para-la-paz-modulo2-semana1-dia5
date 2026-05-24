@@ -1,66 +1,66 @@
 Modelo de datos tipo message – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Angelica Tejera Utria
+Fecha: 23/05/26
+Nombre de la rama: angelica_tejera
 
 Un mensaje comunitario debe tener una estructura clara antes de publicarse o guardarse.
 
 Campos obligatorios:
 
 1. titulo
-Descripción:
+Descripción: Nombre claro y breve que identifica la propuesta o mensaje comunitario.
 Título claro del mensaje o propuesta.
 
 2. mensaje
-Descripción:
+Descripción: Texto principal donde se explica la propuesta, idea o información que se quiere comunicar.
 Contenido principal de la propuesta o aviso.
 
 3. categoria
-Descripción:
+Descripción: Tema que organiza el contenido dentro de la plataforma, como cultura de paz o convivencia digital.
 Tema que permite organizar el mensaje.
 
 4. audiencia
-Descripción:
+Descripción: Grupo de personas al que está dirigido el mensaje o propuesta.
 Grupo al que va dirigido el mensaje.
 
 5. tono
-Descripción:
+Descripción: Forma en la que se comunica el mensaje, por ejemplo pedagógico, informativo o reflexivo.
 Forma en que se comunica el mensaje.
 
 6. llamadoAccion
-Descripción:
+Descripción: Acción que se espera que realice la comunidad después de leer el mensaje.
 Acción esperada por parte de la comunidad.
 
 7. autor
-Descripción:
+Descripción: Persona, grupo o entidad responsable de crear y enviar la propuesta.
 Persona o grupo responsable del mensaje.
 
 8. estado
-Descripción:
+Descripción: Situación actual de la propuesta dentro de la plataforma, como recibida o publicada.
 Situación actual del mensaje. Ejemplo: recibida, en revisión, publicada.
 
 9. revisionEditorial
-Descripción:
+Descripción: Estado de la revisión del contenido para verificar que cumpla las normas comunicativas.
 Estado de revisión comunicativa. Ejemplo: pendiente, aprobada, requiere ajuste.
 
 10. fecha
-Descripción:
+Descripción: Día y hora en que la propuesta fue enviada o registrada en el sistema.
 Momento en que fue recibida la propuesta.
 
 Campos opcionales:
 
 1. fuente
-Respuesta:
+Respuesta: Lugar de donde proviene la información o datos utilizados en la propuesta.
 
 2. evidenciaMinima
-Respuesta:
+Respuesta: Prueba básica que respalda el mensaje, como imágenes, enlaces o documentos.
 
 3. canal
-Respuesta:
+Respuesta: Medio por el cual se compartirá el mensaje, por ejemplo página web, redes sociales o correo.
 
 4. responsableRevision
-Respuesta:
+Respuesta: Persona encargada de revisar y aprobar el contenido antes de publicarlo.
 
 Categorías permitidas:
 
@@ -83,3 +83,10 @@ Explica con tus palabras:
 ¿Por qué este modelo ayuda a organizar mejor la información comunitaria?
 
 Respuesta:
+Este modelo ayuda a organizar mejor la información porque establece una estructura clara y ordenada para
+cada propuesta o mensaje comunitario. Los campos obligatorios permiten identificar fácilmente el propósito,
+la audiencia y el estado de cada publicación. Además, las categorías facilitan clasificar la información y
+encontrarla más rápido dentro de la plataforma. Las reglas de publicación ayudan a evitar desinformación,
+lenguaje ofensivo y contenido inapropiado, promoviendo una comunicación más responsable. También
+mejora la transparencia y la trazabilidad, ya que permite saber quién publicó el mensaje, cuándo fue enviado
+y si fue revisado antes de publicarse.
